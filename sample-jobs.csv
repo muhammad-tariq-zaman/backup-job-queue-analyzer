@@ -1,0 +1,7 @@
+job_id,system,queued_minutes,sla_minutes
+BK-101,File Server,190,180
+BK-102,Mail Server,100,120
+BK-103,Database,45,60
+BK-104,Web Server,200,240
+BK-105,ERP System,130,120
+BK-106,Print Server,10,60
